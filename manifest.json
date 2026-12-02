@@ -1,0 +1,12 @@
+{
+  "display_name": "ST Stream Fix",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "author": "ST Stream Fix",
+  "version": "1.0.0",
+  "minimum_client_version": "1.18.0",
+  "auto_update": false
+}

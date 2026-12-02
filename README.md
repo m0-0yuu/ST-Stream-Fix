@@ -2,6 +2,10 @@
 
 SillyTavern 单人 Chat Completion 流式稳定性修复扩展（测试版）。不替换核心文件，不依赖服务端插件、外部服务、npm 安装或 API 密钥。以本次提供的新版酒馆原始源码为基准，重点针对 DeepSeek 等 Chat Completion 的 AI 帮答、正常回复和重新生成。
 
+## 使用
+在酒馆的「扩展管理 → 安装扩展」中粘贴本仓库链接。
+https://github.com/m0-0yuu/ST-Stream-Fix
+
 ## 功能
 
 - **启用流式稳定性修复**（默认开）：只接管与当前流式处理器的 AbortSignal 对应的、同源 Chat Completion 生成 POST 请求。保持原始请求参数、SSE 解析器、消息处理和聊天保存函数；不拦截 `/api/chats/save`，不改保存次数、保存格式或界面正常解锁位置。
